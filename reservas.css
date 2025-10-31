@@ -1,0 +1,386 @@
+/* Reset y base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.fila {
+  font-family: Arial, sans-serif;
+  display: flex;            
+  align-items: center;      
+  gap: 10px;
+  width: 95%;              
+  left: 0;                  
+  padding: -10px 0;      
+  line-height: 0.;    
+}
+
+
+.caja {
+  background: rgba(85, 86, 87, 0.2); 
+  margin-top: -40px;
+  flex-grow: 1;             
+  width: 100%;              
+  padding: 20px;
+  border-radius: 90px;
+  font-size: 30px;
+  display: flex;           
+  justify-content: space-evenly; 
+  align-items: center;     
+}
+
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    overflow-x: hidden;
+}
+
+/* HEADER: fondo lateral a lateral y más transparente */
+header {
+    background: linear-gradient(rgba(0, 123, 255, 0.7), rgba(0, 123, 255, 0.5)),
+                url('./img/imagenes_reservas/banner_alquiler_canchas.jpg') center/cover;
+    color: white;
+    text-align: center;
+    position: relative;
+    width: 100vw;
+    height: 600px; /* ajusta la altura como quieras */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* centra verticalmente el texto */
+    align-items: center;
+}
+
+
+/* Capa semi-transparente (más tenue que antes) */
+header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.25); /* 25% opacidad: más transparente */
+    z-index: 0;
+}
+
+header h1,
+header p {
+    position: relative;
+    z-index: 1;
+}
+
+/* Navegación */
+nav {
+    background: rgba(51, 51, 51, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 15px 0;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: white;
+    margin: 0 20px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+    position: relative;
+}
+
+nav a:hover {
+    color: #007bff;
+}
+
+nav a::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background: #007bff;
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* Contenedor principal */
+main {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+/* Intro y secciones */
+.intro {
+    text-align: center;
+    margin-bottom: 50px;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.intro h2 {
+    color: #007bff;
+    font-size: 2em;
+    margin-bottom: 15px;
+}
+
+.section {
+    margin-bottom: 60px;
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.section:hover {
+    transform: translateY(-5px);
+}
+
+.section h2 {
+    color: #007bff;
+    font-size: 2.2em;
+    text-align: center;
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.section i {
+    font-size: 2.5em;
+    color: #28a745;
+}
+
+/* Grid de canchas */
+.court-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.court-card {
+    background: linear-gradient(145deg, #ffffff, #f0f0f0);
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.court-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background: linear-gradient(90deg, #007bff, #28a745);
+}
+
+.court-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+.court-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    transition: transform 0.3s ease;
+}
+
+.court-card:hover img {
+    transform: scale(1.1);
+}
+
+.court-card h3 {
+    color: #333;
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+
+.court-card p {
+    color: #666;
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+/* Estados y formularios */
+.status {
+    display: inline-block;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.available {
+    background: #d4edda;
+    color: #155724;
+}
+
+.unavailable {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.booking-form {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+.booking-form input, 
+.booking-form select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 2px solid #e9ecef;
+    border-radius: 8px;
+    font-size: 1em;
+    transition: border-color 0.3s ease;
+}
+
+.booking-form input:focus, 
+.booking-form select:focus {
+    outline: none;
+    border-color: #007bff;
+}
+
+.booking-form button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(90deg, #007bff, #0056b3);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+.booking-form button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,123,255,0.4);
+}
+
+/* Notas y cajas auxiliares */
+.affiliate-note {
+    background: linear-gradient(90deg, #fff3cd, #ffeaa7);
+    border: 1px solid #ffeaa7;
+    padding: 15px;
+    border-radius: 10px;
+    margin: 15px 0;
+    color: #856404;
+    text-align: center;
+    font-weight: 500;
+}
+
+.login-prompt {
+    background: #e3f2fd;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.prices {
+    background: #e9ecef;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Footer */
+.footer {
+  position: relative;
+  width: 100%;
+  top: 10px;
+  margin-top: 90px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  background-color: #6e6e6e;
+  color: white;
+  padding: 30px 60px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-col {
+  align-items: center;
+  flex: 1;
+  margin: 0 20px;
+}
+
+.footer h3 {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.footer p {
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.redes .icons {
+  align-items: center;
+  display: flex;
+  gap: 15px;
+  margin-bottom: 10px;
+
+}
+
+.redes img {
+  align-items: center;
+  width: 30px;
+  height: 30px;
+  transition: transform 0.3s;
+}
+
+.redes img:hover {
+  align-items: center;
+  transform: scale(1.1);
+}
+
+.correo {
+  align-items: center;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.ubicacion p {
+  align-items: center;
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    header h1 { font-size: 2em; }
+    .court-grid { grid-template-columns: 1fr; }
+    .section { padding: 20px; }
+}

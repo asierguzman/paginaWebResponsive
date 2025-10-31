@@ -1,0 +1,332 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #ffffff;
+  overflow-x: hidden; 
+}
+
+/* --- HEADER GENERAL --- */
+.main-header {
+  font-family: Arial, Helvetica, sans-serif;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 60px;
+  background: linear-gradient(135deg, #2b3d5c, #4a6fa5, #80b3a3);
+  color: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* --- LOGO --- */
+.logo img {
+  margin-top: 10px;
+  width: 130px;
+  height: auto;
+}
+
+/* --- MENÚ PRINCIPAL --- */
+.menu-principal ul {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.menu-principal a {
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  font-size: 17px;
+  transition: color 0.3s ease;
+}
+
+.menu-principal a:hover {
+  color: #ffd166;
+}
+
+/* --- MENÚ DESPLEGABLE --- */
+.dropdown {
+  position: relative;
+}
+
+.submenu {
+  display: none;
+  position: absolute;
+  top: 110%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(255, 255, 255, 0.97);
+  list-style: none;
+  padding: 8px 0;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+  min-width: 160px;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+}
+
+/* Mostrar submenu al pasar el mouse */
+.dropdown:hover .submenu {
+  display: block;
+  opacity: 1;
+  visibility: visible;
+  top: 100%;
+}
+
+/* --- ITEMS DEL SUBMENÚ --- */
+.submenu li a {
+  color: #333;
+  display: block;
+  padding: 10px 20px;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+
+.submenu li a:hover {
+  background: #eaeaea;
+}
+
+/* --- BOTÓN DERECHA (REGISTRARME) --- */
+.menu-derecha .btn-registrarme {
+  margin-right: 100px;
+  background: #ffffff;
+  color: #333;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 10px 25px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+.menu-derecha .btn-registrarme:hover {
+  background: #fff;
+  color: #000;
+  transform: scale(1.05);
+}
+
+/* --- RESPONSIVO --- */
+@media (max-width: 768px) {
+  .main-header {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .menu-principal ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .submenu {
+    position: static;
+    box-shadow: none;
+    transform: none;
+    border-radius: 0;
+  }
+}
+
+
+
+
+
+.texto_banner{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    color: #ffffff;
+    position: absolute;
+    margin-top: 170px;
+    margin-left: 90px;
+    box-shadow: #333;
+  
+}
+
+.newsletter {
+  width: 100%;
+  background: #3b82f6;
+  padding: 40px 20px;
+  margin: 20px auto;
+  text-align: center;
+  width: 100%;
+  color: white;
+}
+
+.newsletter h2,
+.newsletter h3 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.newsletter p {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+}
+
+
+
+.filtros {
+  background-color: #f1f5f9;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.filtros-busqueda {
+  display: flex;
+  gap: 10px;
+}
+
+.filtros input,
+.filtros select {
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+}
+
+/* Productos */
+.grid-productos {
+  margin-top: 50px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 40px;
+}
+ 
+.producto {
+  margin-top: -30px;
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  text-align: center;
+  padding: 15px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.producto:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 8px 15px rgba(0,0,0,0.15);
+}
+
+.producto img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.producto h4 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  margin: 10px 0;
+  color: #1e293b;
+}
+
+.producto p {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.precio {
+  font-family: Arial, Helvetica, sans-serif;
+  display: block;
+  font-size: 20px;
+  font-weight: bold;
+  color: #3b82f6;
+  margin-bottom: 10px;
+}
+
+.producto button {
+  width: 100%;
+  padding: 10px;
+  background-color: #2055ac;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.producto button:hover {
+  background-color: #2563eb;
+}
+
+/* Footer */
+.footer {
+  position: relative;
+  width: 100%;
+  top: 10px;
+  margin-top: 90px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  background-color: #6e6e6e;
+  color: white;
+  padding: 30px 60px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-col {
+  align-items: center;
+  flex: 1;
+  margin: 0 20px;
+}
+
+.footer h3 {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.footer p {
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.redes .icons {
+  align-items: center;
+  display: flex;
+  gap: 15px;
+  margin-bottom: 10px;
+
+}
+
+.redes img {
+  align-items: center;
+  width: 30px;
+  height: 30px;
+  transition: transform 0.3s;
+}
+
+.redes img:hover {
+  align-items: center;
+  transform: scale(1.1);
+}
+
+.correo {
+  align-items: center;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.ubicacion p {
+  align-items: center;
+  font-size: 14px;
+  margin: 5px 0;
+}

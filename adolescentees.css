@@ -1,0 +1,368 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #ffffff;
+  overflow-x: hidden; 
+}
+
+/* --- HEADER GENERAL --- */
+.main-header {
+  font-family: Arial, Helvetica, sans-serif;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 60px;
+  background: linear-gradient(135deg, #2b3d5c, #4a6fa5, #80b3a3);
+  color: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* --- LOGO --- */
+.logo img {
+  margin-top: 10px;
+  width: 130px;
+  height: auto;
+}
+
+/* --- MENÚ PRINCIPAL --- */
+.menu-principal ul {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.menu-principal a {
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  font-size: 17px;
+  transition: color 0.3s ease;
+}
+
+.menu-principal a:hover {
+  color: #ffd166;
+}
+
+/* --- MENÚ DESPLEGABLE --- */
+.dropdown {
+  position: relative;
+}
+
+.submenu {
+  display: none;
+  position: absolute;
+  top: 110%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(255, 255, 255, 0.97);
+  list-style: none;
+  padding: 8px 0;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+  min-width: 160px;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+}
+
+/* Mostrar submenu al pasar el mouse */
+.dropdown:hover .submenu {
+  display: block;
+  opacity: 1;
+  visibility: visible;
+  top: 100%;
+}
+
+/* --- ITEMS DEL SUBMENÚ --- */
+.submenu li a {
+  color: #333;
+  display: block;
+  padding: 10px 20px;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+
+.submenu li a:hover {
+  background: #eaeaea;
+}
+
+/* --- BOTÓN DERECHA (REGISTRARME) --- */
+.menu-derecha .btn-registrarme {
+  margin-right: 100px;
+  background: #ffffff;
+  color: #333;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 10px 25px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+.menu-derecha .btn-registrarme:hover {
+  background: #fff;
+  color: #000;
+  transform: scale(1.05);
+}
+
+/* --- RESPONSIVO --- */
+@media (max-width: 768px) {
+  .main-header {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .menu-principal ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .submenu {
+    position: static;
+    box-shadow: none;
+    transform: none;
+    border-radius: 0;
+  }
+}
+
+
+
+
+
+
+.texto_cabecera{
+    font-family: Arial, Helvetica, sans-serif;
+    position: relative;
+    color: #ffffff;
+    margin-right: 70px;
+    margin-top: -500px;
+    text-align: right;
+   
+}
+
+.seccion-estadisticas {
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 360px;
+    background: #3b82f61a;
+    padding: -20px 0; 
+    border-radius: 1rem;
+    margin-bottom: 3rem;
+    border: 2px solid rgba(59, 130, 246, 0.2);
+}
+
+.grid-estadisticas {
+    font-size: 20px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    text-align: center;
+}
+
+@media (min-width: 768px) {
+    .grid-estadisticas {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.item-estadistica {
+    padding: -20px 0; /* 👈 más delgado arriba y abajo */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px; /* 👈 un poco de espacio entre elementos */
+}
+
+.numero-estadistica {
+    width: 100%;
+    font-size: 35px;
+    font-weight: bold;
+    color: #3b82f6;
+    padding: 2px 0; /* 👈 menos espacio vertical */
+}
+
+
+.texto-estadistica {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:25px;
+}
+
+.contenedor-grid {
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-top: 90px;
+  margin-left: 40px;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  grid-template-rows: 180px 180px; 
+  gap: 25px;
+  max-width: 1000px;
+  width: 90%;
+}
+
+.women {
+  grid-row: span 2;
+}
+
+.cuadro {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.cuadro img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+} 
+
+.cuadro h2 {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  margin: 0;
+  padding: 8px 16px;
+  font-size: 22px;
+  color: #fff;
+  background: rgba(0,0,0,0.5);
+  border-radius: 6px;
+}
+.texto_lado_grid{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin-left: 1100px;
+    margin-top: -330px;
+}
+
+
+.texto_nuestro_menu{
+    margin-left: 870px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 180px;
+}
+
+.cartas_restaurante {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  flex-wrap: wrap; 
+  margin: 40px auto;
+  max-width: 100%;
+  margin-top: 8%;
+  margin-left: 9px;
+}
+
+.cartas_restaurante div,
+.carta {
+  background-color: #ebebeb;
+  margin-top: -90px;
+  margin-left: 30px;
+  padding: 20px;
+  border-radius: 15px;
+  width: 250px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  font-family: Arial, Helvetica, sans-serif;
+  transition: transform 0.3s ease;
+}
+
+.carta:hover {
+  transform: translateY(-8px);
+}
+
+.carta img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.carta h3 {
+  color: #000000;
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.carta p {
+  font-size: 14px;
+  color: #000000;
+}
+
+.footer {
+  margin-top: 80px;
+  position: relative;
+  width: 100%;
+  top: 65px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  background-color: #6e6e6e;
+  color: white;
+  padding: 30px 60px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-col {
+  align-items: center;
+  flex: 1;
+  margin: 0 20px;
+}
+
+.footer h3 {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.footer p {
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.redes .icons {
+  align-items: center;
+  display: flex;
+  gap: 15px;
+  margin-bottom: 10px;
+
+}
+
+.redes img {
+  align-items: center;
+  width: 30px;
+  height: 30px;
+  transition: transform 0.3s;
+}
+
+.redes img:hover {
+  align-items: center;
+  transform: scale(1.1);
+}
+
+.correo {
+  align-items: center;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.ubicacion p {
+  align-items: center;
+  font-size: 14px;
+  margin: 5px 0;
+}

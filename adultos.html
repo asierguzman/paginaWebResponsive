@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Area para Adultos</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link rel="stylesheet" href="adultos.css">
+</head>
+
+<body>
+    <div class="fila">
+    <img src="logo.png" width="246" style="margin: 15px;">
+    
+    <div class="caja">
+      <p>Inicio</p>
+      <p>Tiendas</p>
+      <p>Piscinas</p>
+      <p>Gym</p>
+      <p>¿Quienes somos?</p>
+      <p>Registrarte</p>
+    </div>
+  </div>
+  
+
+  <header>
+    <h1>Instalaciones Exclusivas para Adultos</h1>
+    <p>Explora espacios diseñados para tu bienestar y diversión. Un vistazo a lo que ofrecemos.</p>
+  </header>
+
+  <main>
+<section class="picnic-banner">
+  <div class="picnic-content">
+    <h2>Zona de Picnic</h2>
+    <p>Sumérgete en un espacio de relajación total con tus seres queridos en nuestra zona de picnic.</p>
+  </div>
+</section>
+
+    <section id="galeria" class="galeria-section">
+  <h2><i class="fas fa-images"></i> Galería de Experiencias</h2>
+
+  <div class="galeria-grid">
+    <div class="galeria-card">
+      <img src="./img/imagenes_adultos/jacuzzi_adultos.jpg">
+      <h3>Jacuzzi</h3>
+      <p>Sumérgete en un espacio de relajación total con agua caliente</p>
+    </div>
+
+    <div class="galeria-card">
+      <img src="./img/imagenes_adultos/telesferico.jpg">
+      <h3>Aventura en telesferico</h3>
+      <p>Explora senderos naturales y respira aire puro en un entorno espectacular.</p>
+    </div>
+
+    <div class="galeria-card">
+      <img src="./img/imagenes_adultos/sauna.png">
+      <h3>Sauna</h3>
+      <p>Relájateen nuestro sauna</p>
+    </div>
+  </div>
+</section>
+
+    <section id="cine" class="facility-section">
+      <h2 class="texto_cine">Zona de cine</h2>
+      <div class="cine-banner">
+        <h3>¡Disfruta del Mejor Cine en Nuestras Pantallas!</h3>
+        <p>Capacidad para 50 personas con proyecciones de alta calidad. Un espacio para el entretenimiento.</p>
+      </div>
+
+      <div class="movie-list">
+        <div class="movie-item">
+          <img src="./img/imagenes_adultos/pelicula_1.jpg">
+          <h4>Inception</h4>
+          <p>Un thriller de ciencia ficción con giros inesperados.</p>
+        </div>
+
+        <div class="movie-item">
+          <img src="./img/imagenes_adultos/pelicula_2.jpg">
+          <h4>The Great Gatsby</h4>
+          <p>Una historia de amor y ambición en la era del jazz.</p>
+        </div>
+
+        <div class="movie-item">
+          <img src="./img/imagenes_adultos/pelicula_3.jpg">
+          <h4>Inglourious Basterds</h4>
+          <p>Una aventura de venganza durante la Segunda Guerra Mundial.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+      <div class="footer-col">
+    <h3>Que hacemos ?</h3>
+    <p>
+      En el Centro Recreacional ADSO creamos experiencias inolvidables para toda la familia. 
+      Ofrecemos espacios seguros, divertidos y llenos de vida donde niños, jóvenes y adultos 
+      pueden disfrutar de actividades recreativas, deportivas y culturales.
+    </p>
+  </div>
+
+  <div class="footer-col redes">
+    <h3>Síguenos en redes</h3>
+    <div class="icons">
+   <!-- Aquí deberían ir las fotos de YouTube, Instagram, Facebook y X -->
+
+    </div>
+    <p class="correo">CentrorecreacionalADSO@Gmail.com</p>
+  </div>
+
+  <div class="footer-col ubicacion">
+    <h3>Ubicados en :</h3>
+    <p><strong>Dirección:</strong> Calle Principal #123, Barrio Lomas Turbas, Fonseca</p>
+    <p>🕒 <strong>Horario de atención:</strong> Lunes a Domingo de 9:00 a.m. a 5:00 p.m.</p>
+  </div>
+</footer>
+
+
+  <script>
+    document.querySelectorAll('a[href^="#"]').forEach(link=>{
+      link.addEventListener('click',function(e){
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({behavior:'smooth'});
+      });
+    });
+  </script>
+
+</body>
+</html>

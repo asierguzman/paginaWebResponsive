@@ -1,0 +1,287 @@
+/* ----- ESTILOS GENERALES ----- */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(to bottom, #f8c8dc, #e0b0ff, #c7a0e6);
+  overflow-x: hidden;
+}
+
+/* ----- HEADER MODERNO ----- */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: linear-gradient(135deg, rgba(30,58,138,0.8), rgba(124,58,237,0.7));
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  z-index: 1000;
+  transition: all 0.3s ease;
+}
+
+.header-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.logo-img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+}
+
+.logo-text {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+/* ----- NAVEGACIÓN ----- */
+.nav {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.nav-list {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-item {
+  position: relative;
+}
+
+.nav-link {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  display: block;
+}
+
+.nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+  transform: translateY(-2px);
+}
+
+/* ----- SUBMENÚ ----- */
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  list-style: none;
+  padding: 0.5rem 0;
+  min-width: 150px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+  transition: all 0.3s ease;
+}
+
+.dropdown:hover .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.dropdown-menu li {
+  padding: 0.5rem 1rem;
+}
+
+.dropdown-menu a {
+  color: #1e3a8a;
+  text-decoration: none;
+  font-weight: 400;
+  transition: color 0.3s ease;
+}
+
+.dropdown-menu a:hover {
+  color: #7c3aed;
+}
+
+/* ----- BOTÓN REGISTRAR ----- */
+.header-actions {
+  display: flex;
+  align-items: center;
+}
+
+.btn-register {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(135deg, #ff6b6b, #ffa500);
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.4rem;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(255, 107, 107, 0.3);
+}
+
+.btn-register img {
+  width: 18px;
+  height: 18px;
+}
+
+.btn-register:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(255, 107, 107, 0.5);
+  background: linear-gradient(135deg, #ff5252, #ff8c00);
+}
+
+/* ----- BANNER PRINCIPAL ----- */
+.banner {
+  background-image: url('banner_dulces.png');
+  background-size: cover;
+  background-position: center;
+  height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 90px; /* Espacio para header fijo */
+}
+
+.banner h1 {
+  font-size: 55px;
+  color: #fff;
+  background: rgba(255,255,255,0.25);
+  padding: 10px 40px;
+  border-radius: 20px;
+  backdrop-filter: blur(12px);
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+/* ----- SECCIÓN PRODUCTOS ----- */
+.contenedor-productos {
+  margin-top: 110px;
+  padding: 40px 60px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* ✅ 4 productos por fila */
+  gap: 95px;
+}
+
+
+.producto {
+  background: linear-gradient(180deg, #e0b6f7, #caa5f0);
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  text-align: center;
+  padding: 20px 10px;
+  transition: transform 0.3s ease;
+}
+
+.producto:hover {
+  transform: scale(1.05);
+}
+
+.producto img {
+  width: 180px;
+  height: 200px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.producto h3 {
+  font-size: 15px;
+  margin: 5px 0;
+}
+
+.producto p {
+  background-color: rgba(0,0,0,0.6);
+  color: white;
+  padding: 6px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+/* ----- SECCIÓN BEBIDAS ----- */
+h2 {
+  background-color: rgba(53, 136, 231, 0.7);
+  color: #ffffff;
+  display: inline-block;
+  padding: 8px 20px;
+  border-radius: 10px;
+  margin: 40px 60px 10px;
+  font-weight: 600;
+}
+
+/* ----- FOOTER ----- */
+footer {
+  background-color: #4a4a4a;
+  color: #fff;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  padding: 20px 10px;
+  font-size: 14px;
+}
+
+footer a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 5px;
+}
+
+footer a:hover {
+  color: #a0e0ff;
+}
+
+/* ----- RESPONSIVE ----- */
+@media (max-width: 768px) {
+  .header-container {
+    flex-direction: column;
+    padding: 1rem;
+  }
+
+  .nav-list {
+    flex-direction: column;
+    gap: 1rem;
+    margin: 1rem 0;
+  }
+
+  .dropdown-menu {
+    position: static;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    background: rgba(255, 255, 255, 0.9);
+    margin-top: 0.5rem;
+    box-shadow: none;
+  }
+
+  .nav-link {
+    padding: 0.5rem;
+  }
+
+  .header-actions {
+    margin-top: 1rem;
+  }
+}

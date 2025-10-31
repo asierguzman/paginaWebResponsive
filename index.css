@@ -1,0 +1,489 @@
+body {
+  background-color: #ffffff;
+  overflow-x: hidden; 
+}
+
+    
+
+.caja h1, .caja p {
+  margin: 0; 
+}
+
+.contenedor-foto {
+  position: relative;
+  display: inline-block;
+  margin-top: -60px;
+  width: 100%;
+}
+
+.foto {
+  width: 100%;
+  height: auto;
+}
+
+.bienvenida {
+  text-align: center;
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  position: absolute;
+  top:18%;
+  left: 18%;
+  color: #fff;
+  font-size: 40px;
+  padding: 1px 200px;
+  border-radius: 0px 30px 30px 0px;
+  margin-left: -95px;
+  z-index: 10;
+}
+
+.entrada_azul {
+  width: calc(100% - 150px); /* corregido */
+  height: 200px;
+  margin-top: -50px;   
+  margin-left: 75px;
+  margin-right: 75px;
+  margin-bottom: 75px;
+}
+
+.entrada_naranja {
+  width: calc(100% - 150px); /* corregido */
+  height: 200px;
+  margin-top: -50px;   
+  margin-left: 75px;
+  margin-right: 75px;
+  margin-bottom: 75px;
+}
+
+.entradas_contenedor {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 70px;   
+  margin: 90px ;
+}
+
+.horario {
+  margin-left: 45px;
+  position: absolute;
+  margin-top: -112px;
+  font-size: 20px;
+  color: black;
+  background: #ffffff;
+  padding: 50px;
+  border-radius: 10px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  width: calc(100% - 90px); /* corregido */
+  margin-right: 40px;
+  z-index: -1;  
+}
+
+.restaurante_contenedor {
+  position: relative;
+  display: inline-block;
+}
+
+.restaurante {
+  margin-top: -107px;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.texto_restaurante {
+  position: absolute;
+  font-family: Arial, Helvetica, sans-serif;
+  top: 16%;               
+  left: 18%;
+  transform: translate(-50%, -50%); 
+  color: white;
+  font-size: 45px;
+  font-weight: bold;
+  padding: 20px 35px;
+  border-radius: 10px;
+}
+.texto_debajo_texto_restaurante{
+  border-radius: 12px;
+  background-color: #00000080;
+  width: 560px;
+  font-size: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: left;
+  position: absolute;
+  top: 33%;
+  left: 98px;
+  color: #ffffff;
+  margin-right: 30px;
+  padding: 30px;
+}
+
+.boton_restaurante_menu{
+  position: absolute;
+  bottom: 60px;  
+  left: 20%;
+  transform: translateX(-50%);
+  background-color: rgba(0, 0, 0, 0.6);
+  color: #ffffff;
+  border: none;
+  padding: 19px 45px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.boton_restaurante {
+  position: absolute;
+  bottom: 60px;  
+  left: 8%;
+  transform: translateX(-50%);
+  background-color: rgba(255, 0, 0, 0.6);
+  color: #ffffff;
+  border: none;
+  padding: 19px 45px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.texto_antes_de_secciones {
+  font-size: 30px;
+  color: black;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  margin-top: 1px;
+}
+
+.secciones_contenedor {
+  margin-top: -80px;
+  display: flex;
+  justify-content: center;
+  gap: 60px; 
+  margin: 50px 0;
+}
+.boton_niños{
+  position:relative;
+  font-size: 20px;
+  color: #f7f7f7;
+  border-radius: 17px;
+  padding: 15px 70px;
+  border: none;
+  margin: 20px;
+  bottom: 60px;  
+  background-color: #f4bb85;
+  cursor: pointer;
+  width: 300px;
+  transition: transform 0.3s ease;
+}
+.boton_niños:hover {
+  transform: translateY(-8px);
+}
+.boton_adolescentes{
+  position:relative;
+  font-size: 20px;
+  color: #f7f7f7;
+  border-radius: 17px;
+  padding: 15px 70px;
+  border: none;
+  margin: 20px;
+  bottom: 60px;  
+  background-color: #85cef4;
+  cursor: pointer;
+  width: 300px;
+  transition: transform 0.3s ease;
+}
+.boton_adolescentes:hover {
+  transform: translateY(-8px);
+}
+.boton_adultos{
+  position:relative;
+  font-size: 20px;
+  color: #f7f7f7;
+  border-radius: 17px;
+  padding: 15px 70px;
+  border: none;
+  margin: 20px;
+  bottom: 60px;  
+  background-color: #85f4a1;
+  cursor: pointer;
+  width: 300px;
+  transition: transform 0.3s ease;
+}
+
+.boton_adultos:hover {
+  transform: translateY(-8px);
+}
+
+.seccion {
+  text-align: center;
+}
+
+.seccion_img {
+  position: relative;
+  top: -70px;
+  left: 20px;
+  width: 300px;  
+  height: auto;
+  border-radius: 15px;
+  display: block;
+}
+
+.seccion_texto {
+  font-family: Arial, sans-serif;
+  margin-top: 15px;
+  font-size: 24px;
+  font-weight: bold;
+  color: white;
+  background: rgba(37, 51, 173, 0.5);
+  padding: 10px 20px;
+  border-radius: 12px;
+  display: inline-block;
+}
+
+.piscina_index_contenedor {
+  width: 100%;
+  position: relative;
+  display: inline-block;
+}
+
+.piscina_index {
+  width: 100%;
+  margin-top: -40px;
+  filter: brightness(60%);
+}
+
+.texto_foto_piscina_index {
+  position: absolute;
+  text-align: left;
+  font-family: Arial, Helvetica, sans-serif;
+  top: 22%;               
+  left: 84%;
+  transform: translate(-50%, -50%); 
+  color: white;
+  font-size: 45px;
+  padding: 15px 25px;
+  border-radius: 10px;
+  width: 600px;
+  align-items: center;
+}
+.texto_debajo_texto_piscina_index{
+  margin-right: 8%;
+  font-size: 20px;
+  text-align: left;
+  color: #ffffff;
+  position: absolute;
+  top: 40%;
+  left: 68%;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.boton_piscina_index {
+  padding: 19px 45px;
+  border-radius: 12px;
+  position: absolute;
+  bottom: 145px;  
+  left: 90%;
+  margin-top: 90px;
+  transform: translateX(-50%);
+  background-color: #1ca1e3;
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.texto_cancha_index{
+  position: absolute;
+  font-size: 30px;
+  font-family: Arial, sans-serif;
+  padding: 25px 30px; 
+  border-radius: 12px; 
+  right: 610px;
+  text-align: center;
+  margin-top: -35px;
+}
+
+.cartas_canchas {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  flex-wrap: wrap; 
+  margin: 40px auto;
+  max-width: 100%;
+  margin-top: 12%;
+}
+
+.carta {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f8fc;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 250px;
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.carta:hover {
+  transform: translateY(-8px);
+}
+
+.carta img {
+  font-family: Arial, Helvetica, sans-serif;
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.carta h3 {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #555353;
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.carta p {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  color: #333;
+}
+
+.texto_gym_index{
+  color: white;
+  position: absolute;
+  margin-left: 3%;
+  margin-top: -940px;
+  font-size: 45px;
+  font-family: Arial, sans-serif;
+  padding: 15px 25px; 
+  border-radius: 12px; 
+  right: 1000px; 
+}
+
+.texto_pequeño_gym{
+  position: relative;
+  top: 30px;
+  margin-left: 1%;
+  font-size: 20px;
+}
+
+.boton_gym_index{
+  position:relative;
+  margin: 20px;
+  margin-top:-900px;
+  background-color: #FFD60A;
+  color: #ffffff;
+  border: none;
+  padding: 20px 45px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 25px;
+  bottom: 310px;  
+  left: 4%;
+}
+
+.foto_gym_index{
+  width: 100%;
+  position: relative;
+  top: -60px;
+}
+
+.tarjeta {
+  margin-top: -150px;
+  margin-left: 80px;
+  margin-right: 80px;
+  position: absolute;
+  display: flex;
+  background-color: #ffffff;                  
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);                            
+}
+
+.tarjeta-img {
+  width: 250px;                   
+  height: auto;
+  border-radius: 8px;
+  margin-right: 20px;
+}
+
+.tarjeta-texto {
+  font-family: Arial, sans-serif;
+  font-size: 25px;
+  line-height: 1.6;
+  color: #000;
+  text-align: justify;
+}
+
+.estacionamiento{
+  position: relative;
+  width: 100%;
+  margin-top: 180px;
+}
+
+.footer {
+  position: relative;
+  width: 94%;
+  top: -70px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  background-color: #6e6e6e;
+  color: white;
+  padding: 30px 60px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-col {
+  align-items: center;
+  flex: 1;
+  margin: 0 20px;
+}
+
+.footer h3 {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.footer p {
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.redes .icons {
+  align-items: center;
+  display: flex;
+  gap: 15px;
+  margin-bottom: 10px;
+
+}
+
+.redes img {
+  align-items: center;
+  width: 30px;
+  height: 30px;
+  transition: transform 0.3s;
+}
+
+.redes img:hover {
+  align-items: center;
+  transform: scale(1.1);
+}
+
+.correo {
+  align-items: center;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.ubicacion p {
+  align-items: center;
+  font-size: 14px;
+  margin: 5px 0;
+}
+
